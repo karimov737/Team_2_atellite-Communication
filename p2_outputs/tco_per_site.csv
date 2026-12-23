@@ -1,0 +1,3 @@
+System,Power_W,Energy_kWh_yr,Power_USD_yr_UZ2026,CapEx_HW_USD,CapEx_Install_Prot_USD,Total_CapEx_USD,OpEx_Service_yr,OpEx_Power_Maint_yr,Total_OpEx_yr,TCO_3yr_per_site_USD,TCO_3yr_10_sites_USD,USD_per_DL_Mbps_mo_Adv
+"GEO HTS (Ka, 1.2m VSAT)*",65.0,569.0,51.94,3500.0,1800.0,5300.0,5400.0,451.94,5851.94,22856.0,228558.0,114.1
+Starlink Perf. Gen 3 (LEO)**,90.0,788.0,71.92,1999.0,1100.0,3099.0,6360.0,371.92,6731.92,23295.0,232948.0,23.3

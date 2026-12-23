@@ -1,0 +1,4 @@
+Storm_Class,Visibility_km,Atten_14.4GHz_DL_dB,Atten_22GHz_UL_dB,Total_E2E_dB,Source
+Light,1.046,0.49,0.64,1.13,"MDPI Electronics 2025, 14(22), 4377"
+Moderate,0.3022,3.84,4.42,8.26,"MDPI Electronics 2025, 14(22), 4377"
+Extreme,0.0837,18.2,20.66,38.85,"MDPI Electronics 2025, 14(22), 4377"

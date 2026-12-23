@@ -1,0 +1,5 @@
+System,Propagation_RTT_ms,Modem_FEC_Proc_ms,Gateway_Core_ms,Queue_Handover_ms,Total_E2E_RTT_ms,One_Way_ms
+"GEO HTS (Ka, 60°E)",504.6,60.0,30.0,10.0,604.6,302.3
+"OneWeb LEO (1200 km, El=25°)",29.4,15.0,12.0,12.0,68.4,34.2
+"Starlink LEO (463 km, El=25°)",12.9,12.0,10.0,12.0,46.9,23.4
+"Starlink LEO (463 km, El=40°)",9.2,12.0,10.0,8.0,39.2,19.6

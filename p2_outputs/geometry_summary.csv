@@ -1,0 +1,7 @@
+System,Alt_km,El_deg,Az_deg,Range_km,RTT_phys_ms,Max_Doppler_12GHz_kHz
+GEO HTS (60.0°E),35786.0,39.52,178.6,37817.3,504.6,0.0
+"Starlink (463 km, El=40°)",463.0,40.0,tracking,688.6,9.2,218.2
+"Starlink (463 km, El=25°)",463.0,25.0,tracking,963.2,12.9,258.2
+"Starlink hist. (550 km, El=25°)",550.0,25.0,tracking,1123.4,15.0,253.3
+"OneWeb (1200 km, El=40°)",1200.0,40.0,tracking,1692.9,22.6,187.2
+"OneWeb (1200 km, El=25°)",1200.0,25.0,tracking,2204.8,29.4,221.4

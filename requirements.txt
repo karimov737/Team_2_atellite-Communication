@@ -1,0 +1,6 @@
+itur==0.4.0
+numpy
+pandas
+matplotlib
+python-pptx
+pillow

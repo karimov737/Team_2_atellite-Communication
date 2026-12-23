@@ -1,0 +1,5 @@
+Terminal,Orbit_Band,Dimensions_mm,Mass_kg,Power_W,Ingress_Temp,RF_Throughput,Public_Price_2026
+Starlink Performance (Gen 3),LEO Ku,609x396x40,5.2,75-100,IP68/IP69K; -40 to +60 C,400+ Mbps DL,"~$1,999 HW; $55-$530/mo US Business (50GB-2TB)"
+Hughes HL1120W (OneWeb),LEO Ku,598x827x146,24.0,150 avg / 300 peak,Outdoor; -40 to +55 C,EIRP +36.6 dBW; ~190-195/32-35 Mbps,B2B on request
+Intellian OW11FL (OneWeb),LEO Ku,973x505x132,20.5,250 avg / 380 peak,IP66; -40 to +55 C,~190-195/32-35 Mbps,B2B on request
+Global Skyware VS-1215915 (1.2m Ka),GEO Ka,1200 mm aperture,50.3,BUC/modem dependent,-50 to +80 C; 720h salt fog ASTM B-117,Rx 45.6 dBi @19.2 GHz; Tx 49.0 dBi @29 GHz,B2B on request
